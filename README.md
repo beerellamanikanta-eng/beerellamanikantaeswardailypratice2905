@@ -47,6 +47,7 @@
 ## Array
 |  |
 | ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0503-next-greater-element-ii) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -76,6 +77,7 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0365-water-and-jug-problem) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [2409-count-days-spent-together](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2409-count-days-spent-together) |
 ## Depth-First Search
 |  |
