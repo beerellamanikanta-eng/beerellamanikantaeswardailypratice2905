@@ -1,18 +1,20 @@
 
-class Solution(object):
+class Solution:
     def nextGreaterElement(self, nums1, nums2):
         stack = []
-        k = {}
+        mp = {}
 
-        for i in range(len(nums2)-1, -1, -1):
-            while stack and stack[-1] <= nums2[i]:
-                stack.pop()
-            if stack:
-                k[nums2[i]] = stack[-1]
-            else:
-                k[nums2[i]] = -1
-            stack.append(nums2[i])
-        ans = []
+        for num in nums2:
+            while stack and stack[-1] < num:
+                mp[stack.pop()] = num
+            stack.append(num)
+
+        result = []
+
         for num in nums1:
-            ans.append(k[num])
-        return ans
+            if num in mp:
+                result.append(mp[num])
+            else:
+                result.append(-1)
+
+        return result
