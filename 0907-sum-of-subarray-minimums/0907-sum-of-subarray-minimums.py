@@ -4,22 +4,34 @@ class Solution:
         n = len(arr)
         mod = 10**9 + 7
 
+        nse = [n] * n
+        pse = [-1] * n
         stack = []
-        left = [0] * n
-        right = [0] * n
         for i in range(n):
             while stack and arr[stack[-1]] > arr[i]:
                 stack.pop()
-            left[i] = i - stack[-1] if stack else i + 1
+            if stack:
+                pse[i] = stack[-1]
+
             stack.append(i)
+
         stack = []
+
         for i in range(n - 1, -1, -1):
             while stack and arr[stack[-1]] >= arr[i]:
                 stack.pop()
-            right[i] = stack[-1] - i if stack else n - i
+
+            if stack:
+                nse[i] = stack[-1]
+
             stack.append(i)
-        
-        ans = 0
+
+        total = 0
+
         for i in range(n):
-            ans += arr[i] * left[i] * right[i]
-        return ans % mod
+            left = i - pse[i]
+            right = nse[i] - i
+
+            total += arr[i] * left * right
+
+        return total % mod
