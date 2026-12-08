@@ -10,6 +10,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0503-next-greater-element-ii) |
+| [0907-sum-of-subarray-minimums](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0907-sum-of-subarray-minimums) |
 ## Design
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0503-next-greater-element-ii) |
+| [0907-sum-of-subarray-minimums](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0907-sum-of-subarray-minimums) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -113,6 +115,7 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0503-next-greater-element-ii) |
+| [0907-sum-of-subarray-minimums](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0907-sum-of-subarray-minimums) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -121,4 +124,8 @@
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0907-sum-of-subarray-minimums) |
 <!---LeetCode Topics End-->
