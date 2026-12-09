@@ -1,13 +1,5 @@
-WITH temp AS (
-    SELECT
-        id,
-        recordDate,
-        temperature,
-        LAG(temperature) OVER (ORDER BY recordDate) AS prev_temp,
-        LAG(recordDate) OVER (ORDER BY recordDate) AS prev_date
-    FROM Weather
-)
-SELECT id
-FROM temp
-WHERE temperature > prev_temp
-AND DATEDIFF(DAY, prev_date, recordDate) = 1;
+SELECT w1.id
+FROM Weather w1
+INNER JOIN Weather w2
+    ON w2.recordDate = DATEADD(DAY, -1, w1.recordDate)
+WHERE w1.temperature > w2.temperature;
