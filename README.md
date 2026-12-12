@@ -18,6 +18,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0232-implement-queue-using-stacks) |
@@ -72,6 +73,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0146-lru-cache) |
 | [0387-first-unique-character-in-a-string](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -161,4 +163,12 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0901-online-stock-span) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
