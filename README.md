@@ -22,6 +22,7 @@
 | [0155-min-stack](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0232-implement-queue-using-stacks) |
+| [0460-lfu-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0460-lfu-cache) |
 | [0901-online-stock-span](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
@@ -75,6 +76,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0146-lru-cache) |
 | [0387-first-unique-character-in-a-string](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0387-first-unique-character-in-a-string) |
+| [0460-lfu-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -167,8 +169,10 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0460-lfu-cache) |
 ## Doubly-Linked List
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
