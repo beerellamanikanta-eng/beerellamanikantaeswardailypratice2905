@@ -64,6 +64,7 @@
 | [0503-next-greater-element-ii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0907-sum-of-subarray-minimums) |
+| [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1004-max-consecutive-ones-iii) |
 | [2104-sum-of-subarray-ranges](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2104-sum-of-subarray-ranges) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -83,6 +84,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0424-longest-repeating-character-replacement) |
 | [0460-lfu-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
+| [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Counting
@@ -199,6 +201,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0424-longest-repeating-character-replacement) |
+| [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1004-max-consecutive-ones-iii) |
 ## Binary Search
 |  |
@@ -207,5 +210,6 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
