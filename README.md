@@ -40,6 +40,7 @@
 | [0402-remove-k-digits](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0424-longest-repeating-character-replacement) |
 | [0680-valid-palindrome-ii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0680-valid-palindrome-ii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2409-count-days-spent-together](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2409-count-days-spent-together) |
 ## Bracket Sequences
 |  |
@@ -87,6 +88,7 @@
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1248-count-number-of-nice-subarrays) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Counting
@@ -207,6 +209,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1248-count-number-of-nice-subarrays) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Binary Search
 |  |
 | ------- |
