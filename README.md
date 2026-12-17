@@ -66,6 +66,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1248-count-number-of-nice-subarrays) |
 | [2104-sum-of-subarray-ranges](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2104-sum-of-subarray-ranges) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -85,6 +86,7 @@
 | [0460-lfu-cache](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0496-next-greater-element-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1248-count-number-of-nice-subarrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Counting
@@ -127,6 +129,7 @@
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1248-count-number-of-nice-subarrays](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1248-count-number-of-nice-subarrays) |
 | [2409-count-days-spent-together](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/2409-count-days-spent-together) |
 ## Depth-First Search
 |  |
@@ -203,6 +206,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0424-longest-repeating-character-replacement) |
 | [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1248-count-number-of-nice-subarrays) |
 ## Binary Search
 |  |
 | ------- |
@@ -212,4 +216,5 @@
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/beerellamanikanta-eng/beerellamanikantaeswardailypratice2905/tree/master/1248-count-number-of-nice-subarrays) |
 <!---LeetCode Topics End-->
