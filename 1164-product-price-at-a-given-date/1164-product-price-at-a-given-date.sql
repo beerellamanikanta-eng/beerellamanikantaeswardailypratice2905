@@ -1,17 +1,20 @@
-SELECT
-    P.product_id,
-    ISNULL(LP.new_price, 10) AS price
-FROM
+WITH CTE AS
 (
-    SELECT DISTINCT product_id
+    SELECT
+        product_id,
+        new_price,
+        ROW_NUMBER() OVER
+        (
+            PARTITION BY product_id
+            ORDER BY change_date DESC
+        ) AS rn
     FROM Products
-) P
-LEFT JOIN Products LP
-    ON P.product_id = LP.product_id
-    AND LP.change_date = 
-    (
-        SELECT MAX(change_date)
-        FROM Products P2
-        WHERE P2.product_id = P.product_id
-          AND P2.change_date <= '2019-08-16'
-    );
+    WHERE change_date <= '2019-08-16'
+)
+SELECT
+    DISTINCT P.product_id,
+    ISNULL(C.new_price, 10) AS price
+FROM Products AS P
+LEFT JOIN CTE C
+    ON P.product_id = C.product_id
+    AND C.rn = 1;
